@@ -1,15 +1,13 @@
-# Excuse Entry: Got stuck in a revolving door that flagged my shoes as 'too confident for the premises.'
+# Funniest One-Line Excuse for Being Late
 
-## Description
-A one-line excuse for being late submitted to the make.fun "Funniest One-Line Excuse for Being Late" competition.
+make.fun entry for `u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab`.
 
-## How to Run
-```bash
-python main.py
-```
+The entry: `main.py` writes one line to `entry.txt`:
 
-## Output
-The script prints the excuse line and writes it to `entry.txt` in the directory specified by `MAKEFUN_OUTPUT_DIR` (default: `./`).
+> Got stuck in a revolving door that flagged my shoes as 'too confident for the premises.'
 
-## License
-MIT
+Run: `python main.py` — output lands in `entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+
+MIT licensed.
+
+[![Competition](https://make.fun/sarivenia84-netizen/excuse90-1212/reward.svg)](https://make.fun)
